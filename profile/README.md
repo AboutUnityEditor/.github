@@ -15,7 +15,7 @@
 
 ## 资源生产
 
-- **检查与清理**　[Unity-Resource-Checker](https://github.com/AboutUnityEditor/Unity-Resource-Checker) · [AssetChecker](https://github.com/AboutUnity/AssetChecker) · [UnityAssetDanshari](https://github.com/AboutUnityEditor/UnityAssetDanshari) · [UnityAssetCleaner](https://github.com/AboutUnityEditor/UnityAssetCleaner)
+- **检查与清理**　[Unity-Resource-Checker](https://github.com/AboutUnityEditor/Unity-Resource-Checker) · [AssetChecker_xiejianqiu](https://github.com/AboutUnity/AssetChecker_xiejianqiu) · [UnityAssetDanshari](https://github.com/AboutUnityEditor/UnityAssetDanshari) · [UnityAssetCleaner](https://github.com/AboutUnityEditor/UnityAssetCleaner)
 - **场景烘焙、路径与植被**　[BakingTools](https://github.com/AboutUnityEditor/BakingTools) · [PathPointTool](https://github.com/AboutUnity/PathPointTool) · [unity3d-billboard-generator](https://github.com/AboutUnity/unity3d-billboard-generator)
 - **网格、关卡与顶点绘制**　[MeshEditor](https://github.com/AboutUnity/MeshEditor) · [SabreCSG](https://github.com/AboutUnityEditor/SabreCSG) · [VertexPaint](https://github.com/AboutUnityEditor/VertexPaint) · [UVPreview](https://github.com/AboutUnityEditor/UVPreview)
 - **纹理与调色板**　[TextureTools](https://github.com/AboutUnity/TextureTools) · [TextureUnpacker](https://github.com/AboutUnity/TextureUnpacker) · [swatchr](https://github.com/AboutUnity/swatchr)
@@ -28,6 +28,12 @@
 - **运行时编辑与日志**　[RuntimeEditor_HDRP](https://github.com/AboutUnityEditor/RuntimeEditor_HDRP) · [UberLogger](https://github.com/AboutUnityFramework/UberLogger)
 - **FairyGUI 工作流与生成器**　[FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow) · [fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code)
 - **LeoECS Lite 调试器**　[EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
+
+## 同名项目怎么选
+
+- **编辑器命令**　[代码求值和自动补全](https://github.com/AboutUnityEditor/unity-shell) · [运行外部命令](https://github.com/AboutUnityEditor/Unity-Shell_labbbirder)
+- **远程调试**　[katsumasa 维护版](https://github.com/AboutUnityEditor/UnityChoseKun) · [yuki4080 旧分支](https://github.com/AboutUnityEditor/UnityChoseKun-yuki4080)
+- **网格编辑**　[EitanWong 可扩展编辑器](https://github.com/AboutUnityEditor/MeshEditor) · [coding2233 编辑窗口](https://github.com/AboutUnity/MeshEditor)
 
 ---
 
