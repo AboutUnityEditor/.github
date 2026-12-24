@@ -49,7 +49,7 @@
 
 - [RuntimeUnityEditor](https://github.com/AboutUnityDiagnostics/RuntimeUnityEditor) 在运行时查看 Unity 场景层级和对象属性。
 
-[AboutUnity/InspectorHistory-Unity_adamgryu](https://github.com/AboutUnity/InspectorHistory-Unity_adamgryu) · [AboutUnity/NaughtyAttributes](https://github.com/AboutUnity/NaughtyAttributes) · [AboutUnity/unity-editor-icons](https://github.com/AboutUnity/unity-editor-icons) · [Game-Challenge/NaughtyAttributes](https://github.com/Game-Challenge/NaughtyAttributes) · [Game-Challenge/Unity-AutoSave](https://github.com/Game-Challenge/Unity-AutoSave)
+[AboutUnity/InspectorHistory-Unity_adamgryu](https://github.com/AboutUnity/InspectorHistory-Unity_adamgryu) · [AboutUnityEditor/NaughtyAttributes](https://github.com/AboutUnityEditor/NaughtyAttributes) · [AboutUnity/unity-editor-icons](https://github.com/AboutUnity/unity-editor-icons) · [Game-Challenge/Unity-AutoSave](https://github.com/Game-Challenge/Unity-AutoSave)
 
 ## 相关专题
 
