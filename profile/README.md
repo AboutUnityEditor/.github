@@ -39,6 +39,12 @@
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityEditor/repositories)
 
+## 编辑器扩展与数据工具
+
+地图导入、批量重命名、表格和工具栏扩展可分别参考以下项目。
+
+[SuperTiled2Unity](https://github.com/AboutUnityEditor/SuperTiled2Unity) · [unity-mulligan-renamer](https://github.com/AboutUnityEditor/unity-mulligan-renamer) · [Unity-QuickSheet](https://github.com/AboutUnityEditor/Unity-QuickSheet) · [unity-toolbar-extender](https://github.com/AboutUnityEditor/unity-toolbar-extender)
+
 ## 相关项目
 
 [AboutUnity/InspectorHistory-Unity_adamgryu](https://github.com/AboutUnity/InspectorHistory-Unity_adamgryu) · [AboutUnity/NaughtyAttributes](https://github.com/AboutUnity/NaughtyAttributes) · [AboutUnity/unity-editor-icons](https://github.com/AboutUnity/unity-editor-icons) · [Game-Challenge/NaughtyAttributes](https://github.com/Game-Challenge/NaughtyAttributes) · [Game-Challenge/Unity-AutoSave](https://github.com/Game-Challenge/Unity-AutoSave)
