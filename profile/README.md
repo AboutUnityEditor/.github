@@ -24,7 +24,7 @@
 
 ## 调试与专用工具
 
-- **独立资源查看工具**　[AboutUnityAssetManagement/AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio)
+- **独立资源查看工具**　[AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio)（Perfare 版）
 - **运行时编辑与日志**　[RuntimeEditor_HDRP](https://github.com/AboutUnityEditor/RuntimeEditor_HDRP) · [AboutUnityFramework/UberLogger](https://github.com/AboutUnityFramework/UberLogger)
 - **FairyGUI 工作流与生成器**　[AboutUnityFramework/FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow) · [AboutUnityFramework/fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code)
 - **LeoECS Lite 调试器**　[AboutUnityFramework/EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
