@@ -47,7 +47,7 @@
 
 ## 相关项目
 
-- [custom-timeline-editor](https://github.com/AboutUnityEditor/custom-timeline-editor) 提供自定义时间轴编辑器示例，请递归检出子模块。
+- [custom-timeline-editor](https://github.com/AboutUnityAnimation/custom-timeline-editor) 提供自定义时间轴编辑器示例，请递归检出子模块。
 
 
 - [RuntimeUnityEditor](https://github.com/AboutUnityDiagnostics/RuntimeUnityEditor) 在运行时查看 Unity 场景层级和对象属性。
@@ -57,3 +57,7 @@
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity)
+
+## 动画开发
+
+[动画绑定路径修复](https://github.com/AboutUnityAnimation/Animation-Repathing) · [自定义时间线轨道](https://github.com/AboutUnityAnimation/CustomTimelineTools)
