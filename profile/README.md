@@ -47,6 +47,9 @@
 
 ## 相关项目
 
+- [custom-timeline-editor](https://github.com/AboutUnityEditor/custom-timeline-editor) 提供自定义时间轴编辑器示例，请递归检出子模块。
+
+
 - [RuntimeUnityEditor](https://github.com/AboutUnityDiagnostics/RuntimeUnityEditor) 在运行时查看 Unity 场景层级和对象属性。
 
 [AboutUnity/InspectorHistory-Unity_adamgryu](https://github.com/AboutUnity/InspectorHistory-Unity_adamgryu) · [AboutUnityEditor/NaughtyAttributes](https://github.com/AboutUnityEditor/NaughtyAttributes) · [AboutUnity/unity-editor-icons](https://github.com/AboutUnity/unity-editor-icons) · [Game-Challenge/Unity-AutoSave](https://github.com/Game-Challenge/Unity-AutoSave)
